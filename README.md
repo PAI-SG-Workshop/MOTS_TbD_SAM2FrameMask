@@ -1,3 +1,10 @@
+<!-- PAI-SG-LINKS:BEGIN -->
+## Project Links
+
+- [Project Portal](https://statera-workshop.github.io/#repo-mots_tbd_sam2framemask)
+- [Statera Workshop Portal](https://statera-workshop.github.io/)
+<!-- PAI-SG-LINKS:END -->
+
 # MOTS_TbD_SAM2FrameMask
 
 **TbD + SAM2 frame masks** - multi-object tracking and segmentation (MOTS) on KITTI-MOTS: a box tracker (tracking by
